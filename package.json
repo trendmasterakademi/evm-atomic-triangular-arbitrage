@@ -1,0 +1,22 @@
+{
+  "name": "triangular-arbitrage",
+  "version": "1.0.0",
+  "description": "Atomic Multi-Hop Triangular Arbitrage Engine for Arbitrum One, Base & Polygon",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "keywords": ["arbitrage", "triangular", "defi", "flashloan", "mev"],
+  "author": "algoteknik (Bugraky123)",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "dotenv": "^18.0.7"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.29.1"
+  }
+}
